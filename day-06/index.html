@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Assignment</title>
+</head>
+<body>
+  <section>
+    <form action="#" method="post">
+      <Fieldset>
+        <legend> Student details </legend>
+
+        <label for="fullname">Full Name*</label>
+        <input type="text" id="fullname" name="fullname" required placeholder="John Doe">
+      
+        <label for="email">Email*</label>
+        <input type="email" id="email" name="email" required placeholder="example@example.com">
+      </Fieldset>
+      <fieldset>
+        <legend>More details </legend>
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required>
+
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob" name="dob">
+        
+        <p>Gender</p>
+        <label for="female">Female </label>
+        <input type="radio" id="female" name="gender" value="female">
+        
+        <label for="male">Male </label>
+        <input type="radio" id="male" name="gender" value="male">
+       
+        <label for="course">Course</label>
+          <select id="course" name="course" required>
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="javascript">Javascript</option>
+            
+          </select>
+        <p>
+          Interests
+        </p>
+        <label for="web-design">Web design</label>
+        <input type="checkbox" name="web-design" id="web-design">
+        
+        <label for="coding">Coding</label>
+        <input type="checkbox" name="coding" id="coding">
+      
+        <label for="design">UI/UX Design</label>
+        <input type="checkbox" name="design" id="design">
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="4" placeholder="Type your text here"></textarea>
+      </fieldset>
+    <button type="submit">Submit</button> &nbsp; &nbsp; &nbsp; &nbsp;
+    <button type="reset">Reset</button>
+
+    </form>
+  </section>
+</body>
+</html>
